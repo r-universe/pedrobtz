@@ -11,6 +11,12 @@
 [submodule "data.sketches"]
 	path = data.sketches
 	url = https://github.com/pedrobtz/data.sketches
+[submodule "dazcache"]
+	path = dazcache
+	url = https://github.com/pedrobtz/dazcache
+[submodule "dazdiff"]
+	path = dazdiff
+	url = https://github.com/pedrobtz/dazdiff
 [submodule "decimal"]
 	path = decimal
 	url = https://github.com/pedrobtz/decimal
@@ -29,6 +35,9 @@
 [submodule "quak"]
 	path = quak
 	url = https://github.com/pedrobtz/quak
+[submodule "zuarrow"]
+	path = zuarrow
+	url = https://github.com/pedrobtz/zuarrow
 [submodule "zubin"]
 	path = zubin
 	url = https://github.com/pedrobtz/zubin
@@ -53,6 +62,9 @@
 [submodule "zuhtml"]
 	path = zuhtml
 	url = https://github.com/pedrobtz/zuhtml
+[submodule "zuhttp"]
+	path = zuhttp
+	url = https://github.com/pedrobtz/zuhttp
 [submodule "zuid"]
 	path = zuid
 	url = https://github.com/pedrobtz/zuid
@@ -65,12 +77,27 @@
 [submodule "zumime"]
 	path = zumime
 	url = https://github.com/pedrobtz/zumime
+[submodule "zumir"]
+	path = zumir
+	url = https://github.com/pedrobtz/zumir
 [submodule "zuproto"]
 	path = zuproto
 	url = https://github.com/pedrobtz/zuproto
+[submodule "zurand"]
+	path = zurand
+	url = https://github.com/pedrobtz/zurand
+[submodule "zuregex"]
+	path = zuregex
+	url = https://github.com/pedrobtz/zuregex
+[submodule "zusbml"]
+	path = zusbml
+	url = https://github.com/pedrobtz/zusbml
 [submodule "zutoml"]
 	path = zutoml
 	url = https://github.com/pedrobtz/zutoml
+[submodule "zuutf"]
+	path = zuutf
+	url = https://github.com/pedrobtz/zuutf
 [submodule "zuxlsx"]
 	path = zuxlsx
 	url = https://github.com/pedrobtz/zuxlsx
