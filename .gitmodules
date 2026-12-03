@@ -122,7 +122,7 @@
 [submodule "zupmxio"]
 	path = zupmxio
 	url = https://github.com/pedrobtz/zupmxio
-	branch = *release
+	branch = 0.1.0
 [submodule "zuproto"]
 	path = zuproto
 	url = https://github.com/pedrobtz/zuproto
