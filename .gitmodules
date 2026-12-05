@@ -108,6 +108,9 @@
 	path = zukomp
 	url = https://github.com/pedrobtz/zukomp
 	branch = 0.2.0
+[submodule "zulm"]
+	path = zulm
+	url = https://github.com/pedrobtz/zulm
 [submodule "zumime"]
 	path = zumime
 	url = https://github.com/pedrobtz/zumime
