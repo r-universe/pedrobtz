@@ -1,0 +1,142 @@
+[
+  {
+    "package": "agecrypt",
+    "releasetag": true
+  },
+  {
+    "package": "azr",
+    "releasetag": true
+  },
+  {
+    "package": "data.sketches",
+    "releasetag": true
+  },
+  {
+    "package": "dazcache",
+    "releasetag": true
+  },
+  {
+    "package": "dazdiff",
+    "releasetag": true
+  },
+  {
+    "package": "decimal",
+    "releasetag": true
+  },
+  {
+    "package": "imf.data",
+    "releasetag": true
+  },
+  {
+    "package": "mdbx",
+    "releasetag": true
+  },
+  {
+    "package": "openlineage",
+    "releasetag": true
+  },
+  {
+    "package": "qio",
+    "releasetag": true
+  },
+  {
+    "package": "quak",
+    "releasetag": true
+  },
+  {
+    "package": "zuarrow",
+    "releasetag": true
+  },
+  {
+    "package": "zubin",
+    "releasetag": true
+  },
+  {
+    "package": "zucbor",
+    "releasetag": true
+  },
+  {
+    "package": "zucrypt",
+    "releasetag": true
+  },
+  {
+    "package": "zucsv",
+    "releasetag": true
+  },
+  {
+    "package": "zuexact",
+    "releasetag": true
+  },
+  {
+    "package": "zufast",
+    "releasetag": true
+  },
+  {
+    "package": "zufft",
+    "releasetag": true
+  },
+  {
+    "package": "zugrpc",
+    "releasetag": true
+  },
+  {
+    "package": "zuhtml",
+    "releasetag": true
+  },
+  {
+    "package": "zuhttp",
+    "releasetag": true
+  },
+  {
+    "package": "zuid",
+    "releasetag": true
+  },
+  {
+    "package": "zujson",
+    "releasetag": true
+  },
+  {
+    "package": "zukomp",
+    "releasetag": true
+  },
+  {
+    "package": "zumime",
+    "releasetag": true
+  },
+  {
+    "package": "zumir",
+    "releasetag": true
+  },
+  {
+    "package": "zuproto",
+    "releasetag": true
+  },
+  {
+    "package": "zurand",
+    "releasetag": true
+  },
+  {
+    "package": "zuregex",
+    "releasetag": true
+  },
+  {
+    "package": "zusbml",
+    "releasetag": true
+  },
+  {
+    "package": "zutoml",
+    "releasetag": true
+  },
+  {
+    "package": "zuutf",
+    "releasetag": true
+  },
+  {
+    "package": "zuxml",
+    "releasetag": true
+  },
+  {
+    "package": "zuyaml",
+    "releasetag": true
+  }
+]

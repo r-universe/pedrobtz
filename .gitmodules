@@ -5,111 +5,149 @@
 [submodule "agecrypt"]
 	path = agecrypt
 	url = https://github.com/pedrobtz/agecrypt
+	branch = *release
 [submodule "azr"]
 	path = azr
 	url = https://github.com/pedrobtz/azr
+	branch = *release
 [submodule "data.sketches"]
 	path = data.sketches
 	url = https://github.com/pedrobtz/data.sketches
+	branch = *release
 [submodule "dazcache"]
 	path = dazcache
 	url = https://github.com/pedrobtz/dazcache
+	branch = *release
 [submodule "dazdiff"]
 	path = dazdiff
 	url = https://github.com/pedrobtz/dazdiff
+	branch = *release
 [submodule "decimal"]
 	path = decimal
 	url = https://github.com/pedrobtz/decimal
+	branch = *release
 [submodule "imf.data"]
 	path = imf.data
 	url = https://github.com/pedrobtz/imf.data
+	branch = *release
 [submodule "mdbx"]
 	path = mdbx
 	url = https://github.com/pedrobtz/mdbx
+	branch = *release
 [submodule "openlineage"]
 	path = openlineage
 	url = https://github.com/pedrobtz/openlineage
+	branch = *release
 [submodule "qio"]
 	path = qio
 	url = https://github.com/pedrobtz/qio
+	branch = *release
 [submodule "quak"]
 	path = quak
 	url = https://github.com/pedrobtz/quak
+	branch = *release
 [submodule "zuarchive"]
 	path = zuarchive
 	url = https://github.com/pedrobtz/zuarchive
 [submodule "zuarrow"]
 	path = zuarrow
 	url = https://github.com/pedrobtz/zuarrow
+	branch = *release
 [submodule "zubin"]
 	path = zubin
 	url = https://github.com/pedrobtz/zubin
+	branch = *release
 [submodule "zucbor"]
 	path = zucbor
 	url = https://github.com/pedrobtz/zucbor
+	branch = *release
 [submodule "zucrypt"]
 	path = zucrypt
 	url = https://github.com/pedrobtz/zucrypt
+	branch = *release
 [submodule "zucsv"]
 	path = zucsv
 	url = https://github.com/pedrobtz/zucsv
+	branch = *release
 [submodule "zuexact"]
 	path = zuexact
 	url = https://github.com/pedrobtz/zuexact
+	branch = *release
 [submodule "zufast"]
 	path = zufast
 	url = https://github.com/pedrobtz/zufast
+	branch = *release
 [submodule "zuffi"]
 	path = zuffi
 	url = https://github.com/pedrobtz/zuffi
 [submodule "zufft"]
 	path = zufft
 	url = https://github.com/pedrobtz/zufft
+	branch = *release
+[submodule "zugrpc"]
+	path = zugrpc
+	url = https://github.com/pedrobtz/zugrpc
+	branch = *release
 [submodule "zuhtml"]
 	path = zuhtml
 	url = https://github.com/pedrobtz/zuhtml
+	branch = *release
 [submodule "zuhttp"]
 	path = zuhttp
 	url = https://github.com/pedrobtz/zuhttp
+	branch = *release
 [submodule "zuid"]
 	path = zuid
 	url = https://github.com/pedrobtz/zuid
+	branch = *release
 [submodule "zujson"]
 	path = zujson
 	url = https://github.com/pedrobtz/zujson
+	branch = *release
 [submodule "zukomp"]
 	path = zukomp
 	url = https://github.com/pedrobtz/zukomp
+	branch = *release
 [submodule "zumime"]
 	path = zumime
 	url = https://github.com/pedrobtz/zumime
+	branch = *release
 [submodule "zumir"]
 	path = zumir
 	url = https://github.com/pedrobtz/zumir
+	branch = *release
 [submodule "zuproto"]
 	path = zuproto
 	url = https://github.com/pedrobtz/zuproto
+	branch = *release
 [submodule "zurand"]
 	path = zurand
 	url = https://github.com/pedrobtz/zurand
+	branch = *release
 [submodule "zuregex"]
 	path = zuregex
 	url = https://github.com/pedrobtz/zuregex
+	branch = *release
 [submodule "zusbml"]
 	path = zusbml
 	url = https://github.com/pedrobtz/zusbml
+	branch = *release
 [submodule "zutoml"]
 	path = zutoml
 	url = https://github.com/pedrobtz/zutoml
+	branch = *release
 [submodule "zuutf"]
 	path = zuutf
 	url = https://github.com/pedrobtz/zuutf
+	branch = *release
 [submodule "zuxlsx"]
 	path = zuxlsx
 	url = https://github.com/pedrobtz/zuxlsx
 [submodule "zuxml"]
 	path = zuxml
 	url = https://github.com/pedrobtz/zuxml
+	branch = *release
 [submodule "zuyaml"]
 	path = zuyaml
 	url = https://github.com/pedrobtz/zuyaml
+	branch = *release
