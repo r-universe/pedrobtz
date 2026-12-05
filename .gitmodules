@@ -35,6 +35,9 @@
 [submodule "quak"]
 	path = quak
 	url = https://github.com/pedrobtz/quak
+[submodule "zuarchive"]
+	path = zuarchive
+	url = https://github.com/pedrobtz/zuarchive
 [submodule "zuarrow"]
 	path = zuarrow
 	url = https://github.com/pedrobtz/zuarrow
