@@ -59,6 +59,9 @@
 [submodule "zufast"]
 	path = zufast
 	url = https://github.com/pedrobtz/zufast
+[submodule "zuffi"]
+	path = zuffi
+	url = https://github.com/pedrobtz/zuffi
 [submodule "zufft"]
 	path = zufft
 	url = https://github.com/pedrobtz/zufft
