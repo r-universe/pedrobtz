@@ -72,7 +72,7 @@
 [submodule "zuexact"]
 	path = zuexact
 	url = https://github.com/pedrobtz/zuexact
-	branch = 0.1.0
+	branch = 0.2.0
 [submodule "zufast"]
 	path = zufast
 	url = https://github.com/pedrobtz/zufast
@@ -149,7 +149,7 @@
 [submodule "zuxml"]
 	path = zuxml
 	url = https://github.com/pedrobtz/zuxml
-	branch = 0.1.0
+	branch = 0.1.1
 [submodule "zuyaml"]
 	path = zuyaml
 	url = https://github.com/pedrobtz/zuyaml
