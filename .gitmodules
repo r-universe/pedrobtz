@@ -33,7 +33,7 @@
 [submodule "mdbx"]
 	path = mdbx
 	url = https://github.com/pedrobtz/mdbx
-	branch = 0.1.2
+	branch = 0.1.3
 [submodule "openlineage"]
 	path = openlineage
 	url = https://github.com/pedrobtz/openlineage
