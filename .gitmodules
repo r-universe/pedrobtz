@@ -119,6 +119,10 @@
 	path = zumir
 	url = https://github.com/pedrobtz/zumir
 	branch = 0.1.0
+[submodule "zupmxio"]
+	path = zupmxio
+	url = https://github.com/pedrobtz/zupmxio
+	branch = *release
 [submodule "zuproto"]
 	path = zuproto
 	url = https://github.com/pedrobtz/zuproto

@@ -108,6 +108,10 @@
     "releasetag": true
   },
   {
+    "package": "zupmxio",
+    "releasetag": true
+  },
+  {
     "package": "zuproto",
     "releasetag": true
   },
