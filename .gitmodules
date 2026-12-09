@@ -83,7 +83,7 @@
 [submodule "zufft"]
 	path = zufft
 	url = https://github.com/pedrobtz/zufft
-	branch = 0.1.0
+	branch = 0.2.0
 [submodule "zugrpc"]
 	path = zugrpc
 	url = https://github.com/pedrobtz/zugrpc
