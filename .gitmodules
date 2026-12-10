@@ -138,7 +138,7 @@
 [submodule "zuprima"]
 	path = zuprima
 	url = https://github.com/pedrobtz/zuprima
-	branch = *release
+	branch = 0.1.0
 [submodule "zuproto"]
 	path = zuproto
 	url = https://github.com/pedrobtz/zuproto
@@ -170,7 +170,7 @@
 [submodule "zutempo"]
 	path = zutempo
 	url = https://github.com/pedrobtz/zutempo
-	branch = *release
+	branch = 0.1.0
 [submodule "zutoml"]
 	path = zutoml
 	url = https://github.com/pedrobtz/zutoml
