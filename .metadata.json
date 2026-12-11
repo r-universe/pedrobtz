@@ -108,6 +108,10 @@
     "releasetag": true
   },
   {
+    "package": "zuprima",
+    "releasetag": true
+  },
+  {
     "package": "zuproto",
     "releasetag": true
   },
@@ -121,6 +125,10 @@
   },
   {
     "package": "zusbml",
+    "releasetag": true
+  },
+  {
+    "package": "zutempo",
     "releasetag": true
   },
   {

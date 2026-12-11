@@ -119,10 +119,26 @@
 	path = zumir
 	url = https://github.com/pedrobtz/zumir
 	branch = 0.1.0
+[submodule "zunpy"]
+	path = zunpy
+	url = https://github.com/pedrobtz/zunpy
+	branch = main
+[submodule "zupdf"]
+	path = zupdf
+	url = https://github.com/pedrobtz/zupdf
+	branch = main
+[submodule "zupix"]
+	path = zupix
+	url = https://github.com/pedrobtz/zupix
+	branch = main
 [submodule "zupmxio"]
 	path = zupmxio
 	url = https://github.com/pedrobtz/zupmxio
 	branch = main
+[submodule "zuprima"]
+	path = zuprima
+	url = https://github.com/pedrobtz/zuprima
+	branch = *release
 [submodule "zuproto"]
 	path = zuproto
 	url = https://github.com/pedrobtz/zuproto
@@ -131,14 +147,30 @@
 	path = zurand
 	url = https://github.com/pedrobtz/zurand
 	branch = 0.1.0
+[submodule "zurds"]
+	path = zurds
+	url = https://github.com/pedrobtz/zurds
+	branch = main
 [submodule "zuregex"]
 	path = zuregex
 	url = https://github.com/pedrobtz/zuregex
 	branch = 0.1.0
+[submodule "zurngtest"]
+	path = zurngtest
+	url = https://github.com/pedrobtz/zurngtest
+	branch = main
 [submodule "zusbml"]
 	path = zusbml
 	url = https://github.com/pedrobtz/zusbml
 	branch = 0.1.0
+[submodule "zuspecial"]
+	path = zuspecial
+	url = https://github.com/pedrobtz/zuspecial
+	branch = main
+[submodule "zutempo"]
+	path = zutempo
+	url = https://github.com/pedrobtz/zutempo
+	branch = *release
 [submodule "zutoml"]
 	path = zutoml
 	url = https://github.com/pedrobtz/zutoml
