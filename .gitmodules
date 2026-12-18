@@ -46,6 +46,10 @@
 	path = quak
 	url = https://github.com/pedrobtz/quak
 	branch = 0.1.2
+[submodule "zuactglm"]
+	path = zuactglm
+	url = https://github.com/pedrobtz/zuactglm
+	branch = main
 [submodule "zuarchive"]
 	path = zuarchive
 	url = https://github.com/pedrobtz/zuarchive
