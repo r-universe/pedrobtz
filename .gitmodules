@@ -73,6 +73,10 @@
 	path = zucsv
 	url = https://github.com/pedrobtz/zucsv
 	branch = 0.1.1
+[submodule "zudedup"]
+	path = zudedup
+	url = https://github.com/pedrobtz/zudedup
+	branch = main
 [submodule "zuexact"]
 	path = zuexact
 	url = https://github.com/pedrobtz/zuexact
@@ -104,6 +108,10 @@
 	path = zuid
 	url = https://github.com/pedrobtz/zuid
 	branch = 0.1.0
+[submodule "zujose"]
+	path = zujose
+	url = https://github.com/pedrobtz/zujose
+	branch = main
 [submodule "zujson"]
 	path = zujson
 	url = https://github.com/pedrobtz/zujson
