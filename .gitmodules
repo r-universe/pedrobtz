@@ -163,6 +163,10 @@
 	path = zurngtest
 	url = https://github.com/pedrobtz/zurngtest
 	branch = main
+[submodule "zusat"]
+	path = zusat
+	url = https://github.com/pedrobtz/zusat
+	branch = main
 [submodule "zusbml"]
 	path = zusbml
 	url = https://github.com/pedrobtz/zusbml
