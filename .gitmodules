@@ -53,6 +53,7 @@
 [submodule "zuarchive"]
 	path = zuarchive
 	url = https://github.com/pedrobtz/zuarchive
+	branch = main
 [submodule "zuarrow"]
 	path = zuarrow
 	url = https://github.com/pedrobtz/zuarrow
@@ -88,6 +89,7 @@
 [submodule "zuffi"]
 	path = zuffi
 	url = https://github.com/pedrobtz/zuffi
+	branch = main
 [submodule "zufft"]
 	path = zufft
 	url = https://github.com/pedrobtz/zufft
@@ -123,6 +125,7 @@
 [submodule "zulm"]
 	path = zulm
 	url = https://github.com/pedrobtz/zulm
+	branch = main
 [submodule "zumime"]
 	path = zumime
 	url = https://github.com/pedrobtz/zumime
@@ -202,6 +205,7 @@
 [submodule "zuxlsx"]
 	path = zuxlsx
 	url = https://github.com/pedrobtz/zuxlsx
+	branch = main
 [submodule "zuxml"]
 	path = zuxml
 	url = https://github.com/pedrobtz/zuxml
