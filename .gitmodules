@@ -182,6 +182,10 @@
 	path = zurngtest
 	url = https://github.com/pedrobtz/zurngtest
 	branch = main
+[submodule "zuroar"]
+	path = zuroar
+	url = https://github.com/pedrobtz/zuroar
+	branch = main
 [submodule "zusat"]
 	path = zusat
 	url = https://github.com/pedrobtz/zusat
@@ -197,6 +201,14 @@
 [submodule "zuspecial"]
 	path = zuspecial
 	url = https://github.com/pedrobtz/zuspecial
+	branch = main
+[submodule "zusvg"]
+	path = zusvg
+	url = https://github.com/pedrobtz/zusvg
+	branch = main
+[submodule "zutable"]
+	path = zutable
+	url = https://github.com/pedrobtz/zutable
 	branch = main
 [submodule "zutempo"]
 	path = zutempo
