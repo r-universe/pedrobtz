@@ -36,10 +36,6 @@
     "releasetag": true
   },
   {
-    "package": "qio",
-    "releasetag": true
-  },
-  {
     "package": "quak",
     "releasetag": true
   },
