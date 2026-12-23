@@ -86,6 +86,10 @@
 	path = zufast
 	url = https://github.com/pedrobtz/zufast
 	branch = 0.1.1
+[submodule "zufax"]
+	path = zufax
+	url = https://github.com/pedrobtz/zufax
+	branch = main
 [submodule "zuffi"]
 	path = zuffi
 	url = https://github.com/pedrobtz/zuffi
@@ -110,6 +114,10 @@
 	path = zuid
 	url = https://github.com/pedrobtz/zuid
 	branch = 0.1.0
+[submodule "zuint"]
+	path = zuint
+	url = https://github.com/pedrobtz/zuint
+	branch = main
 [submodule "zujose"]
 	path = zujose
 	url = https://github.com/pedrobtz/zujose
