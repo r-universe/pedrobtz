@@ -210,6 +210,10 @@
 	path = zusmt
 	url = https://github.com/pedrobtz/zusmt
 	branch = main
+[submodule "zuspark"]
+	path = zuspark
+	url = https://github.com/pedrobtz/zuspark
+	branch = main
 [submodule "zuspecial"]
 	path = zuspecial
 	url = https://github.com/pedrobtz/zuspecial
