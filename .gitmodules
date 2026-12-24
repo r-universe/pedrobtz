@@ -166,6 +166,10 @@
 	path = zupmxio
 	url = https://github.com/pedrobtz/zupmxio
 	branch = main
+[submodule "zupmxode"]
+	path = zupmxode
+	url = https://github.com/pedrobtz/zupmxode
+	branch = main
 [submodule "zuprima"]
 	path = zuprima
 	url = https://github.com/pedrobtz/zuprima
