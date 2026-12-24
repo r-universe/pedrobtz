@@ -133,7 +133,7 @@
 [submodule "zukomp"]
 	path = zukomp
 	url = https://github.com/pedrobtz/zukomp
-	branch = 0.2.0
+	branch = main
 [submodule "zulake"]
 	path = zulake
 	url = https://github.com/pedrobtz/zulake
