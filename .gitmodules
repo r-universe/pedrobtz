@@ -98,6 +98,10 @@
 	path = zufft
 	url = https://github.com/pedrobtz/zufft
 	branch = 0.2.0
+[submodule "zufuzz"]
+	path = zufuzz
+	url = https://github.com/pedrobtz/zufuzz
+	branch = main
 [submodule "zugeo"]
 	path = zugeo
 	url = https://github.com/pedrobtz/zugeo
@@ -238,6 +242,10 @@
 	path = zutoml
 	url = https://github.com/pedrobtz/zutoml
 	branch = 0.1.0
+[submodule "zutsfm"]
+	path = zutsfm
+	url = https://github.com/pedrobtz/zutsfm
+	branch = main
 [submodule "zuutf"]
 	path = zuutf
 	url = https://github.com/pedrobtz/zuutf
