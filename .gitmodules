@@ -194,6 +194,10 @@
 	path = zuproto
 	url = https://github.com/pedrobtz/zuproto
 	branch = 0.1.1
+[submodule "zuqp"]
+	path = zuqp
+	url = https://github.com/pedrobtz/zuqp
+	branch = main
 [submodule "zurand"]
 	path = zurand
 	url = https://github.com/pedrobtz/zurand
