@@ -182,10 +182,6 @@
 	path = zuprima
 	url = https://github.com/pedrobtz/zuprima
 	branch = 0.1.0
-[submodule "zuproof"]
-	path = zuproof
-	url = https://github.com/pedrobtz/zuproof
-	branch = main
 [submodule "zuproto"]
 	path = zuproto
 	url = https://github.com/pedrobtz/zuproto
@@ -213,10 +209,6 @@
 [submodule "zuroar"]
 	path = zuroar
 	url = https://github.com/pedrobtz/zuroar
-	branch = main
-[submodule "zusat"]
-	path = zusat
-	url = https://github.com/pedrobtz/zusat
 	branch = main
 [submodule "zusbml"]
 	path = zusbml
