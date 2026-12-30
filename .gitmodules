@@ -54,10 +54,6 @@
 	path = zuactglm
 	url = https://github.com/pedrobtz/zuactglm
 	branch = main
-[submodule "zuarchive"]
-	path = zuarchive
-	url = https://github.com/pedrobtz/zuarchive
-	branch = main
 [submodule "zuarrow"]
 	path = zuarrow
 	url = https://github.com/pedrobtz/zuarrow
