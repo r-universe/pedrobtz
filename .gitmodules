@@ -154,10 +154,6 @@
 	path = zumir
 	url = https://github.com/pedrobtz/zumir
 	branch = 0.1.0
-[submodule "zumsgpack"]
-	path = zumsgpack
-	url = https://github.com/pedrobtz/zumsgpack
-	branch = main
 [submodule "zunpy"]
 	path = zunpy
 	url = https://github.com/pedrobtz/zunpy
@@ -194,6 +190,10 @@
 	path = zurand
 	url = https://github.com/pedrobtz/zurand
 	branch = 0.1.0
+[submodule "zuray"]
+	path = zuray
+	url = https://github.com/pedrobtz/zuray
+	branch = main
 [submodule "zurds"]
 	path = zurds
 	url = https://github.com/pedrobtz/zurds
